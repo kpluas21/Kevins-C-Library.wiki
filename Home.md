@@ -1,2 +1,2 @@
-# Welcome to the Kevins-C-Library wiki!
-Here you'll find documentation on everything about this C Library.
+Welcome to my open-source C Library! It contains a plethora of tools for anybody wanting to program in C such as generic arrays, linked lists, hashmaps and so on.
+This wiki contains all the documentation needed for anybody working with the tools and programs in this library.
