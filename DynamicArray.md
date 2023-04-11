@@ -4,4 +4,5 @@ Currently it can store elements of one of four data types
 * char
 * float
 * double
+
 Strings will be implemented at a later date
