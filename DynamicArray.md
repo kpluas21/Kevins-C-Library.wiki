@@ -1,0 +1,1 @@
+DynamicArray is a generic dynamic array capable of storing elements rapidly.
